@@ -1,0 +1,17 @@
+[
+  {
+    "id": 101,
+    "client": "Aina",
+    "estat": "pendent",
+    "linies": [
+      { "producte": "Teclat", " preu": 39.95, "quantitat": 2 },
+      { "producte": "Ratolí", "preu": 24.5, "quantitat": 1 }
+    ]
+  },
+  {
+    "id": 102,
+    "client": "Biel",
+    "estat": "enviada",
+    "linies": [{ "producte": "Monitor", "preu": 189.9, "quantitat": 1 }]
+  }
+]
